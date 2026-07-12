@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Settings</title>
+<style>
+body { font-family: sans-serif; max-width: 400px; margin: 40px auto; }
+input { display: block; margin-bottom: 10px; width: 100%; padding: 6px; }
+</style>
+</head>
+<body>
+<h2>Account Settings</h2>
+<form id="settingsForm">
+  <label>Name</label>
+  <input type="text" id="name">
+  <label>Email</label>
+  <input type="text" id="email">
+  <label>New Password</label>
+  <input type="password" id="password">
+  <label>Confirm Password</label>
+  <input type="password" id="confirmPassword">
+  <label><input type="checkbox" id="notifications"> Email notifications</label>
+  <button type="submit">Save</button>
+</form>
+
+<script src="settings.js"></script>
+</body>
+</html>
